@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GTA 6 第一章結束前必做＆會錯過清單（無劇透）</title>
+<meta name="description" content="GTA 6（PS5 繁體中文版）第一章結束前必做與會錯過要素互動攻略清單：零主線劇透、章節切換點警告、限時支線與永久獨特金槍一覽，支援本機自動記錄勾選進度。" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="GTA 6 第一章結束前必做＆會錯過清單（無劇透）" />
+<meta property="og:description" content="零主線劇透、0 個會錯過獎盃！整理第一章章節切換點警告、一日解放遊艇飾品、M7 據點機制、限時支線、資產保值與永久金色獨特武器，支援互動勾選進度。" />
+<meta property="og:locale" content="zh_TW" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="GTA 6 第一章結束前必做＆會錯過清單（無劇透）" />
+<meta name="twitter:description" content="零主線劇透！整理第一章章節切換點警告、限時支線、資產保值與永久金色獨特武器，支援互動勾選進度。" />
+<style>
+  :root {
+    --bg: #111318;
+    --surface: #191d25;
+    --surface-2: #212733;
+    --border: #2c3444;
+    --text: #dce1ea;
+    --muted: #939eb2;
+    --pink: #e2789a;
+    --teal: #4dbdb1;
+    --gold: #dfb256;
+    --amber: #d98a4e;
+    --danger: #d96b6b;
+    --ok: #5bbd8a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 56px;
+  }
+  a { color: var(--teal); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .wrap { max-width: 780px; margin: 0 auto; padding: 16px; }
+
+  header {
+    background: linear-gradient(135deg, #1a1d28 0%, #1d1a27 60%, #162228 100%);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 18px 18px 16px;
+    margin-bottom: 14px;
+  }
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+    font-size: 12px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: rgba(77, 189, 177, 0.14);
+    color: var(--teal);
+    border: 1px solid rgba(77, 189, 177, 0.28);
+    font-weight: 600;
+  }
+  .pill.safe { background: rgba(91, 189, 138, 0.14); color: var(--ok); border-color: rgba(91, 189, 138, 0.3); }
+  .pill.pink { background: rgba(226, 120, 154, 0.14); color: var(--pink); border-color: rgba(226, 120, 154, 0.3); }
+  .pill.gold { background: rgba(223, 178, 86, 0.14); color: var(--gold); border-color: rgba(223, 178, 86, 0.3); }
+  .pill.danger { background: rgba(217, 107, 107, 0.14); color: var(--danger); border-color: rgba(217, 107, 107, 0.3); }
+
+  h1 { font-size: 20px; font-weight: 700; letter-spacing: 0.2px; margin-bottom: 6px; color: #e9edf4; }
+  .subtitle { font-size: 13.5px; color: var(--muted); }
+
+  .progress-box {
+    margin-top: 14px;
+    background: rgba(17, 19, 24, 0.55);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 10px 12px;
+  }
+  .progress-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+  .progress-bar {
+    height: 7px;
+    background: #252c38;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--teal), var(--pink));
+    border-radius: 999px;
+    transition: width 0.25s ease;
+  }
+
+  .tabs {
+    position: sticky;
+    top: 8px;
+    z-index: 20;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    background: rgba(17, 19, 24, 0.92);
+    backdrop-filter: blur(8px);
+    padding: 6px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 14px;
+  }
+  .tab-btn {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 9px 6px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .tab-btn.active {
+    background: var(--surface-2);
+    color: #eef2f8;
+    box-shadow: inset 0 0 0 1px var(--border);
+  }
+
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 12px;
+  }
+  .card.warn { border-color: rgba(217, 138, 78, 0.45); background: linear-gradient(180deg, rgba(217, 138, 78, 0.08), var(--surface)); }
+  .card.urgent { border-color: rgba(226, 120, 154, 0.45); background: linear-gradient(180deg, rgba(226, 120, 154, 0.08), var(--surface)); }
+  .card.good { border-color: rgba(91, 189, 138, 0.38); background: linear-gradient(180deg, rgba(91, 189, 138, 0.07), var(--surface)); }
+
+  .card h2 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #eaeef5;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .card h3 {
+    font-size: 14.5px;
+    font-weight: 700;
+    margin: 12px 0 6px;
+    color: #d3dae6;
+  }
+  p { font-size: 14px; margin-bottom: 8px; color: var(--text); }
+  p:last-child { margin-bottom: 0; }
+  ul { padding-left: 18px; margin-bottom: 8px; }
+  li { font-size: 14px; margin-bottom: 6px; }
+  li:last-child { margin-bottom: 0; }
+  strong { color: #eef2f8; }
+
+  .kbd {
+    display: inline-block;
+    padding: 1px 6px;
+    font-size: 12px;
+    font-weight: 700;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: #272f3d;
+    border: 1px solid #3c475c;
+    border-radius: 6px;
+    color: #e8ecf4;
+  }
+
+  .check-list { display: flex; flex-direction: column; gap: 10px; }
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: border-color 0.15s ease, opacity 0.15s ease;
+  }
+  .check-item:hover { border-color: #3d485e; }
+  .check-item.done { opacity: 0.58; }
+  .check-item.done .item-title { text-decoration: line-through; }
+
+  .check-item input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    accent-color: var(--teal);
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .item-body { flex: 1; min-width: 0; }
+  .item-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+  }
+  .item-title { font-size: 14.5px; font-weight: 700; color: #edf1f7; }
+  .item-desc { font-size: 13.5px; color: #bfc8d8; }
+  .item-sub { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+
+  .weapon-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  @media (min-width: 600px) {
+    .weapon-grid { grid-template-columns: 1fr 1fr; }
+  }
+  .w-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .w-name { font-size: 13.5px; font-weight: 700; color: var(--gold); margin-bottom: 3px; }
+  .w-loc { font-size: 12.5px; color: #c4cddc; }
+
+  .note-box {
+    background: rgba(77, 189, 177, 0.08);
+    border-left: 3px solid var(--teal);
+    padding: 10px 12px;
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    margin-top: 8px;
+  }
+  .sources {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+  }
+  .sources ul { margin-top: 6px; }
+  .sources li { font-size: 12.5px; margin-bottom: 4px; }
+
+  .footer-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .btn-ghost {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .btn-ghost:hover { color: var(--text); border-color: #46536b; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="meta-row">
+      <span class="pill safe">PS5 繁體中文版</span>
+      <span class="pill">零主線劇透</span>
+      <span class="pill gold">0 個會錯過獎盃</span>
+    </div>
+    <h1>GTA 6 第一章結束前必做＆會錯過清單</h1>
+    <p class="subtitle">涵蓋「一日解放（Day Release）」遊艇進度、M7 據點常見疑問與進第二章前全檢核｜查證日：2026-12-03（遊戲發售日：2026-11-19）</p>
+
+    <div class="progress-box">
+      <div class="progress-head">
+        <span>第一章必做進度（自動儲存在本機）</span>
+        <strong id="progText">0 / 12</strong>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="progFill"></div></div>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="now">重點提醒＆M7</button>
+    <button class="tab-btn" data-tab="missables">進第二章前必清</button>
+    <button class="tab-btn" data-tab="extras">彩蛋＆永久金槍</button>
+  </nav>
+
+  <!-- TAB 1 -->
+  <section id="tab-now" class="panel active">
+    <div class="card urgent">
+      <h2>一日解放（Day Release）遊艇進度提醒 <span class="pill pink">立刻注意</span></h2>
+      <p>本作<strong>沒有任務重玩</strong>。在遊艇「尋找馬蒂亞（Find Mattia）」自由探索階段，<strong>先不要下最底層找馬蒂亞</strong>（一找到就會立刻結束遊艇探索）。</p>
+      <ul>
+        <li><strong>永久會錯過飾品</strong>：先到<strong>中層甲板靠近樓梯欄杆處</strong>與一對情侶對話，免費領取 <strong>露西亞的太陽眼鏡（Lucia's Sunglasses）</strong>。</li>
+        <li><strong>感情度選項</strong>：水上摩托車（小海鯊）競速選<strong>「與傑森共乘」</strong>；後續夜店出現提示時選<strong>「牽手」</strong>。</li>
+        <li><strong>射擊操作</strong>：甲板打香檳瓶時，在 PS5 同時按 <span class="kbd">L3</span> + <span class="kbd">R3</span> 開啟專注模式（子彈時間）。</li>
+      </ul>
+    </div>
+
+    <div class="card good">
+      <h2>M7 據點拿槍＋車消失沒賣掉：完全沒虧，反而是好事！</h2>
+      <p><strong>M7</strong> 是幫派 <strong>馬拉邦特幫（Marabunta Grande）</strong> 簡稱（最常打的是馬里亞納郡的 <strong>新星修車廢棄場 / Nova Auto Junkyard</strong>，裡面是黃金 AK <strong>馬拉邦特幫 KZ-59</strong>、辦公室保險箱密碼 <span class="kbd">7777</span>，以及 <strong>亞班尼 中尉明日之星 / Albany Teniente Manana</strong>；另一處 M7 大麻種植場則是 <strong>Type 9 衝鋒槍</strong>＋<strong>翠綠風流海盜</strong>）。</p>
+      <h3>1. 車子沒賣掉、逃亡消失有影響嗎？</h3>
+      <ul>
+        <li><strong>0 影響</strong>：不影響獎盃、不影響 100%、也沒有絕版。</li>
+        <li><strong>第一章本來就不能賣車／登記個人車</strong>：要等到<strong>第二章主線《摩西（Moses）》</strong>解鎖修車廠後才能賣或登記無追蹤器車輛；第一章偷的車沒登記，逃亡離遠消失屬正常機制，且第一章所有車本來都不會繼承。</li>
+        <li><strong>沒賣掉反而是好事</strong>：幫派據點的「出眾載具（Standout Vehicles）」只要<strong>沒登記也沒賣掉</strong>，等據點重置（圖示變回黃色／過遊戲內 1–2 天／睡覺或重開）就會<strong>重新刷回原據點</strong>；反而「賣掉」多數攻略指出不會再重生。</li>
+        <li><strong>圖鑑已記錄</strong>：只要上過車就已計入 <code>進度 &gt; 載具 &gt; 出眾載具</code>。</li>
+      </ul>
+      <h3>2. 槍已經拿到了就穩了嗎？</h3>
+      <ul>
+        <li><strong>永久保住！</strong>金色圖示的<strong>獨特武器（Unique Weapons）</strong>撿到當下就永久跨章解鎖（傑森與露西亞共用），死亡、被捕、換章都不會消失。</li>
+        <li><strong>進第二章領回方式</strong>：到任何武裝國度（Ammu-Nation）或蓋爾霍恩港 <strong>Gellhorn Outfitters</strong> 的<strong>武器櫃（Weapon Locker）</strong> → 選對應基礎槍款 → 按 PS5 <span class="kbd">△</span> 切換<strong>「變體（Variants）」</strong>即可免費領回。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>先吃定心丸：白金獎盃與 100% 完成度</h2>
+      <p>根據 PowerPyx（2026-11-18 攻略並更新確認），GTA 6 <strong>全遊戲有 0 個會錯過的獎盃</strong>，100% 完成度獎盃《A Long Road》的所有必要項目通關後也都能補解。第一章會錯過的皆為「限定武器、飾品／服裝、限時支線與住處讀物」。</p>
+    </div>
+  </section>
+
+  <!-- TAB 2 -->
+  <section id="tab-missables" class="panel">
+    <div class="card warn">
+      <h2>章節切換點（Point of No Return）警告 <span class="pill danger">必存手動檔</span></h2>
+      <p>完成主線 <strong>《重新整頓／重校準（Recalibration）》</strong> 後，蘭托礁島最南端沙灘會出現任務 <strong>《遊客陷阱（Tourist Trap／接受馬蒂亞的提議）》</strong>。</p>
+      <ul>
+        <li>一旦觸發《遊客陷阱》，會<strong>連續鎖死最後三關主線</strong>直通第二章，期間無法自由探索。</li>
+        <li><strong>務必先留一個獨立手動存檔</strong>（共有 15 格存檔位），確認下面清單都勾完再接《遊客陷阱》！</li>
+      </ul>
+      <div class="note-box">
+        <strong>資產清零避坑</strong>：進第二章會清空隨身現金、BuckMe（元交）活存、住處地板散錢、第一章載具改裝與一般商店普通衣服。<strong>唯有「家庭儲蓄上限 $5,000」、已買槍枝／武器配件、刺青與特殊飾品會繼承</strong>。
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>第一章結束前必清清單（依進度排列）</h2>
+      <div class="check-list">
+        <label class="check-item" data-id="c1">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">1. 一日解放（Day Release）：中層甲板拿露西亞太陽眼鏡</span>
+              <span class="pill pink">永久會錯過</span>
+            </div>
+            <div class="item-desc">遊艇「尋找馬蒂亞」階段，<strong>先別下底層</strong>；到中層甲板樓梯欄杆旁跟情侶對話拿 <strong>露西亞的太陽眼鏡（Lucia's Sunglasses）</strong>。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="c2">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">2. 下班了（Clock Out）：16:00 前接露西亞</span>
+              <span class="pill">限時來電</span>
+            </div>
+            <div class="item-desc">打完《一日解放》後白天自由漫遊時留意露西亞來電（不可拒接；部分攻略指需感情等級 3/4）。開車或騎車在遊戲時間 <strong>16:00 前</strong>到蘭托礁島社區中心接她。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="c3">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">3. 敲鐘！（Ring the Bell!）：去鏽蝕船錨找卡爾喝酒</span>
+              <span class="pill danger">進《身陷沼澤》前截止</span>
+            </div>
+            <div class="item-desc">在去碼頭找布萊恩開主線 <strong>《身陷沼澤（Swamped）》前</strong>，收到卡爾簡訊務必先完成本支線並送他回家，解鎖永久限定 <strong>白色鏽蝕船錨 T 恤與帽子</strong>。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="c4">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">4. 找到遺失的毒品（Find the Lost Drugs）</span>
+              <span class="pill">限時支線</span>
+            </div>
+            <div class="item-desc">卡爾簡訊觸發，到蘭托礁島北側 4 處沼澤回收空投包裹並變現。<strong>在《身陷沼澤》前賣給唐尼（Donnie）價格較高</strong>；進《遊客陷阱》後任務消失。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="c5">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">5. 阿唐的消失（Don Gone）：浴室墨鏡＋後車廂黃金左輪</span>
+              <span class="pill gold">唯一會錯過獨特武器</span>
+            </div>
+            <div class="item-desc">緊接《身陷沼澤》後的主線：① 搜唐尼拖車時拿<strong>浴室架上「唐尼的飛行員太陽眼鏡」</strong>。② 後段處理唐尼的車時，<strong>務必在摧毀車前打開後車廂</strong>拿限定金槍 <strong>唐尼的霍克與立德 .38（Donnie's H&amp;L .38 Revolver）</strong>！</div>
+            <div class="item-sub">提醒：玩家回報拿槍後馬上讀檢查點可能沒正確入庫，建議拿完順打過關並存檔。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="c6">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">6. 雪莉（Shirley）二連支線：蘭姆酒 → 偷代步車</span>
+              <span class="pill danger">進《遊客陷阱》前截止</span>
+            </div>
+            <div class="item-desc">找鄰居雪莉先解 <strong>《拿取雪莉的蘭姆酒（Get Shirley's Rum）》</strong>，睡覺過 1–2 天再找她解 <strong>《偷走代步車（Steal the Scooter）》</strong>（第一章可借開她的白色 Maibatsu Penumbra 跑車）。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="c7">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">7. 閱讀傑森家周圍 5 本書／雜誌＋清空信箱匯款</span>
+              <span class="pill">住處限定</span>
+            </div>
+            <div class="item-desc">搬離後無法回原屋讀：《榮耀的灰燼》（床邊）、《設計致命 / Lethal By Design》（客廳桌）、《虎鯨》（東側客廳窗邊）、《魚叉》（屋下工具室）、《身體副本 / Body Copy》（後甲板健身器材旁）。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="c8">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">8. 家庭儲蓄存滿 $5,000（ATM → BuckMe）</span>
+              <span class="pill safe">資產保值</span>
+            </div>
+            <div class="item-desc">進《遊客陷阱》前，把現金透過 ATM 存入 BuckMe 並轉進 <strong>家庭儲蓄（Family Savings）</strong> 滿額 $5,000，這是唯一直接帶到第二章的銀行資金。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="c9">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">9. 超過 $5,000 的餘錢全買武器／配件／刺青</span>
+              <span class="pill safe">跨章保留</span>
+            </div>
+            <div class="item-desc">多餘現金不要留身上，也<strong>不要花錢改傑森的車（Vapid Ganado）或大量買普通衣服</strong>（實測普通商店衣服不會繼承到第二章）；全砸在武器、配件與刺青最划算。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="c10">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">10. 進《遊客陷阱》前留一個獨立手動存檔</span>
+              <span class="pill danger">保險必做</span>
+            </div>
+            <div class="item-desc">確認完成《重新整頓（Recalibration）》後，先開新欄位手動存檔，再去找沙灘上的露西亞開啟《遊客陷阱》。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="c11">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">11. 溫暖的家（Home Sweet Home）：致電安迪拿夾克</span>
+              <span class="pill pink">章末連戰限定</span>
+            </div>
+            <div class="item-desc">章末連戰第 2 關逃離選擇時，選<strong>「致電安迪（Andy）來接應」</strong>並潛行不被發現上車 → 解鎖 <strong>露西亞的安迪夾克（Andy's Jacket）</strong>。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="c12">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">12. 溫暖的家（Home Sweet Home）：帶走湯瑪斯的照片</span>
+              <span class="pill pink">章末連戰限定</span>
+            </div>
+            <div class="item-desc">離開屋子前，記得拿取前門旁小架子上的 <strong>湯瑪斯的照片（Tomás' Photo）</strong>。</div>
+          </div>
+        </label>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>不用急！這些支線「不會錯過」</h2>
+      <ul>
+        <li><strong>肯頓（Kenton）潛水尋寶線</strong>：第一章末會暫時消失，第二～三章重新開放，通關後也能補。</li>
+        <li><strong>卡爾（Cal）釣魚委託</strong>、<strong>翠鳥幫（Kingfishers）幫派據點</strong>。</li>
+        <li><strong>所有獎盃相關「陌生人與怪咖（Strangers &amp; Freaks）」</strong>（含柯克 Kirk 的臭鼬猿 <em>Skunk Apeology 101</em>）。</li>
+      </ul>
+      <p style="font-size:12.5px; color:var(--muted);">註：若已超過更早期的《暢通管道》《歸家》《實地行動》而錯過雪茄／修屋項鍊／陽台冥想，雖無法回頭補拿，但完全不影響獎盃與 100% 完成度，可放心往前推。</p>
+    </div>
+  </section>
+
+  <!-- TAB 3 -->
+  <section id="tab-extras" class="panel">
+    <div class="card">
+      <h2>隱藏任務、彩蛋與免費好康</h2>
+      <ul>
+        <li><strong>Three Sheets Liquor「會說話的鸚鵡」保險箱</strong>：爬進蘭托礁島 Three Sheets Liquor 後院清場，反覆跟籠中紅鸚鵡對話直到它喊出 <strong>「generator（發電機）」</strong>，調查發電機旁通風口並開辦公室保險箱，現賺約 <strong>$2,300+</strong>。</li>
+        <li><strong>隱藏電台《避世窟（The Vault）》</strong>：第一章即可花 $15 搭公車快速移動到罪惡市中心北側「避世窟」夜店，用手機掃描售票口旁<strong>防毒面具紅海報</strong>，解鎖 24 首隱藏電音電台。</li>
+        <li><strong>一次性隨機事件</strong>：蘭托礁島南部海灣 <strong>Lucky Dog 水上摩托車救援</strong>（報酬 $1,200）等，路過看到就順手解；凱利郡 <strong>UFO 綁架隱藏事件</strong>（永久屬性加成）任何章節深夜單獨去都可觸發。</li>
+        <li><strong>蘭托礁島順手撿</strong>：North Dolphin Drive（近 Corsair Key 橋）民宅二樓臥室的 <strong>Novak Laurent Alcazar 手錶</strong>；鏽蝕船錨酒吧洗手間內的 <strong>Aimie 舞者收藏卡</strong>。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>開局就能免費撿的「永久金色獨特武器」（跨章保留）</h2>
+      <p style="font-size:13px; color:var(--muted);">除了 M7 據點武器與《阿唐的消失》必拿左輪，以下金色獨特武器在第一章周邊就能提前去撿，撿過就永久登錄武器櫃：</p>
+      <div class="weapon-grid">
+        <div class="w-card">
+          <div class="w-name">Assassin Nipper .38（消音手槍）</div>
+          <div class="w-loc">Permit Keys 廢棄間諜船甲板隔間</div>
+        </div>
+        <div class="w-card">
+          <div class="w-name">Smuggler Gorse 425（霰彈槍）</div>
+          <div class="w-loc">Permit Keys 北部島嶼傾斜船身旁</div>
+        </div>
+        <div class="w-card">
+          <div class="w-name">Kingfishers W-22（消音步槍）</div>
+          <div class="w-loc">Wetman Bay 漁棚（Fishing Shacks）</div>
+        </div>
+        <div class="w-card">
+          <div class="w-name">Swamp Bait Akulus＆Cruel Huntsman's SM-69</div>
+          <div class="w-loc">鵜鶘谷（Pelican Valley）破屋及周邊（左輪＋狙擊槍）</div>
+        </div>
+        <div class="w-card">
+          <div class="w-name">Crabshack VF5（軍用衝鋒槍）</div>
+          <div class="w-loc">鵜鶘谷廢棄研究前哨（密碼 <span class="kbd">0212</span>／電腦解謎）</div>
+        </div>
+        <div class="w-card">
+          <div class="w-name">Conspiracist Type 9（衝鋒手槍）</div>
+          <div class="w-loc">Griffin 射擊場附近隱藏地堡艙門</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>100% 完成度省時習慣（PowerPyx 建議）</h2>
+      <ul>
+        <li><strong>看到新載具就掃一下</strong>：用手機 <strong>WAiNK App</strong> 掃描（100% 需掃 200/277 種基礎車型，含船與飛機）。</li>
+        <li><strong>看到新動物就用望遠鏡看</strong>：武器輪切出<strong>望遠鏡</strong>瞄準研究（100% 需 100/255 種，不用狩獵剝皮）。</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="sources">
+    <strong>查證來源（資料日期：2026-12-03｜對應發售版 2026-11-19）</strong>
+    <ul>
+      <li>PowerPyx：<a href="https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/" target="_blank" rel="noopener">Trophy Guide &amp; Roadmap</a> ／ <a href="https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/" target="_blank" rel="noopener">Day Release</a> ／ <a href="https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/" target="_blank" rel="noopener">Don Gone</a> ／ <a href="https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/" target="_blank" rel="noopener">Tourist Trap</a> ／ <a href="https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/" target="_blank" rel="noopener">Personal Car</a></li>
+      <li>Rock Paper Shotgun：<a href="https://www.rockpapershotgun.com/gta-6-nova-auto-junkyard-key-valuables" target="_blank" rel="noopener">Nova Auto Junkyard Key Valuables（M7 據點）</a></li>
+      <li>巴哈姆特 GTA 哈啦板：<a href="https://forum.gamer.com.tw/Co.php?bsn=4737&amp;sn=436295" target="_blank" rel="noopener">GTA6 第一章結束前建議事項（2026-11-20）</a></li>
+      <li>交叉核對：IGN（All Chapter 1 Missables，2026-11-27）、KeenGamer（出眾載具重生與跨章服飾實測，2026-12-03）</li>
+    </ul>
+    <div class="footer-actions">
+      <span>暗色護眼設計｜本機自動記住勾選</span>
+      <button class="btn-ghost" id="resetBtn">重置勾選</button>
+    </div>
+  </footer>
+</div>
+
+<script>
+  const STORAGE_KEY = 'gta6_ch1_checklist_v1';
+  const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+
+  const items = document.querySelectorAll('.check-item');
+  const progText = document.getElementById('progText');
+  const progFill = document.getElementById('progFill');
+
+  function updateProgress() {
+    let done = 0;
+    items.forEach(item => {
+      const cb = item.querySelector('input');
+      item.classList.toggle('done', cb.checked);
+      if (cb.checked) done++;
+    });
+    progText.textContent = `${done} / ${items.length}`;
+    progFill.style.width = `${Math.round((done / items.length) * 100)}%`;
+  }
+
+  items.forEach(item => {
+    const id = item.dataset.id;
+    const cb = item.querySelector('input');
+    if (saved[id]) cb.checked = true;
+    cb.addEventListener('change', () => {
+      saved[id] = cb.checked;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+      updateProgress();
+    });
+  });
+  updateProgress();
+
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    if (!confirm('確定要清空所有勾選進度嗎？')) return;
+    items.forEach(item => {
+      item.querySelector('input').checked = false;
+    });
+    localStorage.removeItem(STORAGE_KEY);
+    updateProgress();
+  });
+
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
