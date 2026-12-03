@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>GTA 6 第一章結束前必做＆會錯過清單（無劇透）</title>
-<meta name="description" content="GTA 6（PS5 繁體中文版）第一章結束前必做與會錯過要素互動攻略清單：零主線劇透、章節切換點警告、限時支線與永久獨特金槍一覽，支援本機自動記錄勾選進度。" />
+<title>GTA 6 第一章《實地行動》起至章末必做＆會錯過清單（無劇透）</title>
+<meta name="description" content="GTA 6（PS5 繁體中文版）從 13% 主線《實地行動（Down to Earth）》一路往後到第一章結束的無劇透互動攻略清單：陽台冥想、烘衣機隱藏 $800、萬里無雲、一日解放遊艇飾品、M7 據點機制、限時支線、唯一會錯過金槍與資產保值，支援本機自動記錄勾選進度。" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="GTA 6 第一章結束前必做＆會錯過清單（無劇透）" />
-<meta property="og:description" content="零主線劇透、0 個會錯過獎盃！整理第一章章節切換點警告、一日解放遊艇飾品、M7 據點機制、限時支線、資產保值與永久金色獨特武器，支援互動勾選進度。" />
+<meta property="og:title" content="GTA 6 第一章《實地行動》起至章末必做＆會錯過清單（無劇透）" />
+<meta property="og:description" content="零主線劇透、0 個會錯過獎盃！從《實地行動（Down to Earth）》完整串接到第一章結束：陽台冥想、烘衣機 $800、萬里無雲、一日解放、敲鐘領獎步驟、阿唐黃金左輪、M7 據點與資產保值，支援互動勾選進度。" />
 <meta property="og:locale" content="zh_TW" />
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="GTA 6 第一章結束前必做＆會錯過清單（無劇透）" />
-<meta name="twitter:description" content="零主線劇透！整理第一章章節切換點警告、限時支線、資產保值與永久金色獨特武器，支援互動勾選進度。" />
+<meta name="twitter:title" content="GTA 6 第一章《實地行動》起至章末必做＆會錯過清單（無劇透）" />
+<meta name="twitter:description" content="零主線劇透！從《實地行動》一路串接到進入第二章前的完整分階段檢核清單、限時支線、資產保值與永久金色獨特武器。" />
 <style>
   :root {
     --bg: #111318;
@@ -69,6 +69,7 @@
   .pill.safe { background: rgba(91, 189, 138, 0.14); color: var(--ok); border-color: rgba(91, 189, 138, 0.3); }
   .pill.pink { background: rgba(226, 120, 154, 0.14); color: var(--pink); border-color: rgba(226, 120, 154, 0.3); }
   .pill.gold { background: rgba(223, 178, 86, 0.14); color: var(--gold); border-color: rgba(223, 178, 86, 0.3); }
+  .pill.amber { background: rgba(217, 138, 78, 0.14); color: var(--amber); border-color: rgba(217, 138, 78, 0.3); }
   .pill.danger { background: rgba(217, 107, 107, 0.14); color: var(--danger); border-color: rgba(217, 107, 107, 0.3); }
 
   h1 { font-size: 20px; font-weight: 700; letter-spacing: 0.2px; margin-bottom: 6px; color: #e9edf4; }
@@ -146,6 +147,7 @@
   .card.warn { border-color: rgba(217, 138, 78, 0.45); background: linear-gradient(180deg, rgba(217, 138, 78, 0.08), var(--surface)); }
   .card.urgent { border-color: rgba(226, 120, 154, 0.45); background: linear-gradient(180deg, rgba(226, 120, 154, 0.08), var(--surface)); }
   .card.good { border-color: rgba(91, 189, 138, 0.38); background: linear-gradient(180deg, rgba(91, 189, 138, 0.07), var(--surface)); }
+  .card.info { border-color: rgba(77, 189, 177, 0.4); background: linear-gradient(180deg, rgba(77, 189, 177, 0.07), var(--surface)); }
 
   .card h2 {
     font-size: 16px;
@@ -181,6 +183,57 @@
     border-radius: 6px;
     color: #e8ecf4;
   }
+
+  .route-flow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    font-size: 12.5px;
+  }
+  .route-node {
+    padding: 3px 9px;
+    border-radius: 8px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    color: #dbe2ee;
+    font-weight: 600;
+  }
+  .route-node.highlight {
+    border-color: rgba(226, 120, 154, 0.5);
+    color: var(--pink);
+  }
+  .route-node.cutoff {
+    border-color: rgba(217, 107, 107, 0.5);
+    color: var(--danger);
+  }
+  .route-arrow { color: var(--muted); font-weight: 700; }
+
+  .phase-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 16px 0 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .phase-head:first-of-type { margin-top: 4px; }
+  .phase-tag {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: rgba(77, 189, 177, 0.16);
+    color: var(--teal);
+    border: 1px solid rgba(77, 189, 177, 0.3);
+  }
+  .phase-tag.p1 { background: rgba(226, 120, 154, 0.16); color: var(--pink); border-color: rgba(226, 120, 154, 0.32); }
+  .phase-tag.p2 { background: rgba(77, 189, 177, 0.16); color: var(--teal); border-color: rgba(77, 189, 177, 0.32); }
+  .phase-tag.p3 { background: rgba(223, 178, 86, 0.16); color: var(--gold); border-color: rgba(223, 178, 86, 0.32); }
+  .phase-tag.p4 { background: rgba(217, 107, 107, 0.16); color: var(--danger); border-color: rgba(217, 107, 107, 0.32); }
+  .phase-title { font-size: 14px; font-weight: 700; color: #e4e9f2; }
 
   .check-list { display: flex; flex-direction: column; gap: 10px; }
   .check-item {
@@ -281,34 +334,57 @@
       <span class="pill safe">PS5 繁體中文版</span>
       <span class="pill">零主線劇透</span>
       <span class="pill gold">0 個會錯過獎盃</span>
+      <span class="pill pink">13%《實地行動》起適用</span>
     </div>
-    <h1>GTA 6 第一章結束前必做＆會錯過清單</h1>
-    <p class="subtitle">涵蓋「一日解放（Day Release）」遊艇進度、M7 據點常見疑問與進第二章前全檢核｜查證日：2026-12-03（遊戲發售日：2026-11-19）</p>
+    <h1>GTA 6 第一章《實地行動》起至章末必做＆會錯過清單</h1>
+    <p class="subtitle">完整串接「實地行動（Down to Earth）」→「萬里無雲／一日解放」→「身陷沼澤／阿唐的消失」→「進第二章前全檢核」與 M7 據點 Q&amp;A｜查證更新：2026-12-03</p>
 
     <div class="progress-box">
       <div class="progress-head">
-        <span>第一章必做進度（自動儲存在本機）</span>
-        <strong id="progText">0 / 12</strong>
+        <span>第一章必做進度（自動儲存在本機，相容舊勾選紀錄）</span>
+        <strong id="progText">0 / 19</strong>
       </div>
       <div class="progress-bar"><div class="progress-fill" id="progFill"></div></div>
     </div>
   </header>
 
   <nav class="tabs" role="tablist">
-    <button class="tab-btn active" data-tab="now">重點提醒＆M7</button>
-    <button class="tab-btn" data-tab="missables">進第二章前必清</button>
+    <button class="tab-btn active" data-tab="now">實地行動＆M7</button>
+    <button class="tab-btn" data-tab="missables">順序必清清單</button>
     <button class="tab-btn" data-tab="extras">彩蛋＆永久金槍</button>
   </nav>
 
   <!-- TAB 1 -->
   <section id="tab-now" class="panel active">
     <div class="card urgent">
-      <h2>一日解放（Day Release）遊艇進度提醒 <span class="pill pink">立刻注意</span></h2>
+      <h2>《實地行動（Down to Earth）》當下必注意重點 <span class="pill pink">13% 進度起點</span></h2>
+      <p>第一章第 14 主線（蘭托礁島布萊恩碼頭辦公室，傑森出發）。任務本身沒有會錯過物品，但<strong>任務內有操作細節</strong>，且<strong>一打完立刻開啟 3 件超容易漏掉的事</strong>：</p>
+      <h3>1. 任務流程操作提醒（PS5）</h3>
+      <ul>
+        <li><strong>清洗船隻</strong>：撿起高壓水槍按住 <span class="kbd">L2</span> + <span class="kbd">R2</span> 沖掉綠色污垢。</li>
+        <li><strong>水上飛機操作</strong>：<span class="kbd">R2</span> 加速、左類比向下拉起飛、<span class="kbd">□</span> 左偏航／<span class="kbd">○</span> 右偏航、<span class="kbd">十字鍵下</span> 標記目標。</li>
+        <li><strong>水上槍戰＆聲譽</strong>：本關首次解鎖專注模式（<span class="kbd">L3</span> + <span class="kbd">R3</span> 子彈時間）。射擊敵人手腳使其失能不殺可累積<strong>專業（Professional）聲譽</strong>，擊殺累積<strong>暴力（Violent）聲譽</strong>，兩者皆可順利過關。</li>
+        <li><strong>三次貨物投放</strong>：前兩次需<strong>降落水面</strong>靠近接應船（露西亞自動丟包）；第三次海岸巡邏隊起疑，<strong>切勿降落</strong>，改為<strong>低空掠過船旁</strong>讓露西亞空中投遞（飛太高會觸發警報引通緝）。</li>
+        <li><strong>返家藏貨</strong>：迅速降落自家碼頭，把毒品袋藏進<strong>屋下儲藏室（健身沙袋旁）的洗衣機／烘衣機內</strong>，再走到屋前支援露西亞。</li>
+      </ul>
+      <h3>2. 打完《實地行動》立刻必做的 3 件事（很容易錯過！）</h3>
+      <ul>
+        <li><strong>① 陽台／露台冥想（第一章專屬場景）</strong>：隔天早上（沒觸發可睡覺再試）到<strong>傑森家廚房找露西亞對話</strong>，跟著她到屋後露台／陽台答應一起冥想（地圖無獨立標記）。可提早解鎖全遊戲 18 個冥想點的第 1 處，做完還能順手拿<strong>屋後上層露台的一本雜誌收藏品</strong>。</li>
+        <li><strong>② 烘衣機隱藏額外 $800（IGN 秘技）</strong>：任務結束後，剛剛藏在<strong>屋下儲藏室洗衣機／烘衣機裡的毒品袋</strong>還留在裡面！拿出來在進《身陷沼澤》前賣給唐尼（Donnie）白賺 <strong>$800</strong>。</li>
+        <li><strong>③ 立刻解鎖兩條線</strong>：手機 BuckMe App 開啟<strong>存錢教學（Deposit Cash Into BuckMe ＆ Save for the Future）</strong>，同時電話會觸發限時支線 <strong>《找到遺失的毒品（Find the Lost Drugs）》</strong>——建議在《萬里無雲》與《身陷沼澤》前清完賣唐尼拿最高價！</li>
+      </ul>
+      <div class="note-box">
+        <strong>後續順序說明</strong>：完成《實地行動》後，<strong>《萬里無雲（Clear Skies）》</strong>與<strong>《一日解放（Day Release）》</strong>都會透過電話解鎖，兩者<strong>可自由選擇先後順序</strong>；兩邊都打完才會開啟《身陷沼澤（Swamped）》。
+      </div>
+    </div>
+
+    <div class="card warn">
+      <h2>《一日解放（Day Release）》遊艇進度提醒 <span class="pill amber">永久飾品＋3 處感情度</span></h2>
       <p>本作<strong>沒有任務重玩</strong>。在遊艇「尋找馬蒂亞（Find Mattia）」自由探索階段，<strong>先不要下最底層找馬蒂亞</strong>（一找到就會立刻結束遊艇探索）。</p>
       <ul>
-        <li><strong>永久會錯過飾品</strong>：先到<strong>中層甲板靠近樓梯欄杆處</strong>與一對情侶對話，免費領取 <strong>露西亞的太陽眼鏡（Lucia's Sunglasses）</strong>。</li>
-        <li><strong>感情度選項</strong>：水上摩托車（小海鯊）競速選<strong>「與傑森共乘」</strong>；後續夜店出現提示時選<strong>「牽手」</strong>。</li>
-        <li><strong>射擊操作</strong>：甲板打香檳瓶時，在 PS5 同時按 <span class="kbd">L3</span> + <span class="kbd">R3</span> 開啟專注模式（子彈時間）。</li>
+        <li><strong>永久會錯過飾品</strong>：先到<strong>中層甲板靠近往底層樓梯的欄杆處</strong>與一對情侶賓客對話，免費領取 <strong>露西亞的太陽眼鏡（Lucia's Sunglasses）</strong>。</li>
+        <li><strong>3 處感情度選項</strong>：① 水上摩托車（小海鯊）競速選<strong>「與傑森共乘」</strong>；② 進罪惡市 Nine1Nine 夜店時選<strong>「牽手」</strong>；③ 最後飯店套房陽台跳泳池場景再次選<strong>「牽手」</strong>。</li>
+        <li><strong>甲板射香檳瓶＆洋裝</strong>：PS5 按 <span class="kbd">L3</span> + <span class="kbd">R3</span> 開專注模式（全中 3/3 會有傑森誇獎特殊台詞）；幫凱特挑洋裝時選的顏色會保留解鎖，其餘顏色之後商店也能買。</li>
       </ul>
     </div>
 
@@ -331,18 +407,42 @@
 
     <div class="card">
       <h2>先吃定心丸：白金獎盃與 100% 完成度</h2>
-      <p>根據 PowerPyx（2026-11-18 攻略並更新確認），GTA 6 <strong>全遊戲有 0 個會錯過的獎盃</strong>，100% 完成度獎盃《A Long Road》的所有必要項目通關後也都能補解。第一章會錯過的皆為「限定武器、飾品／服裝、限時支線與住處讀物」。</p>
+      <p>根據 PowerPyx 與 IGN（2026-11 發售後更新確認），GTA 6 <strong>全遊戲有 0 個會錯過的獎盃</strong>，100% 完成度獎盃《A Long Road》的所有必要項目通關後也都能補解（包含冥想教學：即便錯過第一章蘭托礁島陽台冥想，第二章仍可在蓋爾霍恩港東側補開功能，且 100% 僅需 15/18 個冥想點）。第一章會錯過的皆為「限定武器、飾品／服裝、限時支線、專屬場景與住處讀物」。</p>
     </div>
   </section>
 
   <!-- TAB 2 -->
   <section id="tab-missables" class="panel">
+    <div class="card info">
+      <h2>從《實地行動》到第一章結束完整路線圖</h2>
+      <p>地圖上帶<strong>沙漏圖示</strong>的代表限時任務，看到就優先清；主線為粉底黑字、可選支線為黑底粉字。</p>
+      <div class="route-flow">
+        <span class="route-node highlight">實地行動</span>
+        <span class="route-arrow">→</span>
+        <span class="route-node">陽台冥想＆$800</span>
+        <span class="route-arrow">→</span>
+        <span class="route-node">找遺失毒品</span>
+        <span class="route-arrow">→</span>
+        <span class="route-node">萬里無雲→建立生活 ／ 一日解放</span>
+        <span class="route-arrow">→</span>
+        <span class="route-node">下班了＆敲鐘！</span>
+        <span class="route-arrow">→</span>
+        <span class="route-node">身陷沼澤→阿唐的消失</span>
+        <span class="route-arrow">→</span>
+        <span class="route-node">沉船貨物＆雪莉＆讀物</span>
+        <span class="route-arrow">→</span>
+        <span class="route-node">重新整頓</span>
+        <span class="route-arrow">→</span>
+        <span class="route-node cutoff">存檔＆保值 → 遊客陷阱連戰</span>
+      </div>
+    </div>
+
     <div class="card warn">
       <h2>章節切換點（Point of No Return）警告 <span class="pill danger">必存手動檔</span></h2>
-      <p>完成主線 <strong>《重新整頓／重校準（Recalibration）》</strong> 後，蘭托礁島最南端沙灘會出現任務 <strong>《遊客陷阱（Tourist Trap／接受馬蒂亞的提議）》</strong>。</p>
+      <p>完成主線 <strong>《重新整頓／重新校準（Recalibration）》</strong> 後，蘭托礁島最南端沙灘會出現任務 <strong>《遊客陷阱（Tourist Trap／接受馬蒂亞的提議）》</strong>。</p>
       <ul>
-        <li>一旦觸發《遊客陷阱》，會<strong>連續鎖死最後三關主線</strong>直通第二章，期間無法自由探索。</li>
-        <li><strong>務必先留一個獨立手動存檔</strong>（共有 15 格存檔位），確認下面清單都勾完再接《遊客陷阱》！</li>
+        <li>一旦找沙灘上的露西亞觸發《遊客陷阱》，會<strong>連續鎖死最後三關主線</strong>（《遊客陷阱》→《溫暖的家》→《出院時間》）直通第二章，期間無法自由探索。</li>
+        <li><strong>務必先留一個獨立手動存檔</strong>（共有 15 格存檔位），確認下方 4 階段清單都勾完再接《遊客陷阱》！</li>
       </ul>
       <div class="note-box">
         <strong>資產清零避坑</strong>：進第二章會清空隨身現金、BuckMe（元交）活存、住處地板散錢、第一章載具改裝與一般商店普通衣服。<strong>唯有「家庭儲蓄上限 $5,000」、已買槍枝／武器配件、刺青與特殊飾品會繼承</strong>。
@@ -350,27 +450,114 @@
     </div>
 
     <div class="card">
-      <h2>第一章結束前必清清單（依進度排列）</h2>
+      <h2>分階段必清清單（由《實地行動》一路排到章末）</h2>
+
+      <!-- PHASE 1 -->
+      <div class="phase-head">
+        <span class="phase-tag p1">階段一</span>
+        <span class="phase-title">《實地行動（Down to Earth）》當下與剛打完（約 13%）</span>
+      </div>
       <div class="check-list">
+        <label class="check-item" data-id="e1">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">實地行動（Down to Earth）：任務內操作＆聲譽重點</span>
+              <span class="pill pink">13% 起點</span>
+            </div>
+            <div class="item-desc">洗船按 <span class="kbd">L2</span>+<span class="kbd">R2</span>；水上槍戰解鎖 <span class="kbd">L3</span>+<span class="kbd">R3</span> 專注模式（打手腳失能＋專業聲譽、擊殺＋暴力聲譽皆可過關）；第 3 次空投<strong>切勿降落</strong>改低空飛過；返家把毒品袋藏進<strong>屋下儲藏室洗衣機／烘衣機</strong>再支援露西亞。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="e2">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">實地行動後：與露西亞做「陽台／露台冥想」＋拿上層雜誌</span>
+              <span class="pill pink">第一章專屬場景</span>
+            </div>
+            <div class="item-desc">打完隔天早上（沒觸發可睡覺再試），到<strong>傑森家廚房找露西亞對話</strong>並跟她走到屋後露台答應一起冥想（地圖無獨立標記）。可提早開 18 個冥想點第 1 處，做完順手拿<strong>屋後上層露台雜誌</strong>。</div>
+            <div class="item-sub">補充：即使錯過，第二章《Coffee Break》後可於蓋爾霍恩港補開冥想功能，不影響獎盃與 100%，但蘭托礁島專屬劇情僅此一次。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="e3">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">實地行動後：回洗衣機／烘衣機拿回毒品袋賺額外 $800</span>
+              <span class="pill gold">隱藏額外資金</span>
+            </div>
+            <div class="item-desc">任務結束後，剛剛藏在<strong>屋下儲藏室洗衣機／烘衣機裡的毒品行李袋</strong>還在裡面！拿出來在進《身陷沼澤》前賣給唐尼（Donnie）白賺額外 <strong>$800</strong>。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="e4">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">元交存款引導（Deposit Cash Into BuckMe ＆ Save for the Future）</span>
+              <span class="pill safe">理財起步</span>
+            </div>
+            <div class="item-desc">打開手機 BuckMe App 按 ATM Finder（傑森家旁就有一台）存入隨身現金並開始轉進<strong>家庭儲蓄（Family Savings）</strong>——永久鎖定不可提領，但死亡或換章都不會遺失（第一章滿額 $5,000，活存上限升至 $15,000）。</div>
+          </div>
+        </label>
+      </div>
+
+      <!-- PHASE 2 -->
+      <div class="phase-head">
+        <span class="phase-tag p2">階段二</span>
+        <span class="phase-title">《實地行動》→《萬里無雲／一日解放》（順序可互換）</span>
+      </div>
+      <div class="check-list">
+        <label class="check-item" data-id="c4">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">找到遺失的毒品（Find the Lost Drugs）：4 區沼澤回收變現</span>
+              <span class="pill">限時支線</span>
+            </div>
+            <div class="item-desc">《實地行動》後接電話觸發，回收蘭托礁島北側 4 區帶黃閃燈＆嗶嗶聲包裹（Recreation Area 2 包［樹上 1 包需打落＋碼頭尾水中 1 包］、Burned Houses 3 包、Pelican Valley 2 包［驅趕鱷魚］、Thorpe Adventures 棚屋內敵人旁半塊磚）。<strong>建議在《萬里無雲》與《身陷沼澤》前賣給唐尼（Donnie）拿最高價</strong>；進《遊客陷阱》後消失。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="e5">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">萬里無雲（Clear Skies）→ 建立生活（Building a Life）</span>
+              <span class="pill">主線連段</span>
+            </div>
+            <div class="item-desc">接布萊恩電話後於下午赴 Southwind 水上飛機開啟《萬里無雲》：① 過 Abismo Key 大橋前建議路上搶台大卡車開，避免撞壞傑森愛車花修車費（IGN 提醒）；② 後段飛車黨（Final Chapter）機庫停滿各式機車，清場空檔可用手機 <strong>WAiNK App</strong> 順手掃車衝圖鑑（PowerPyx 提示）；③ 過關後自動無縫進入《建立生活》（組咖啡桌，無會錯過物）。</div>
+          </div>
+        </label>
+
         <label class="check-item" data-id="c1">
           <input type="checkbox" />
           <div class="item-body">
             <div class="item-top">
-              <span class="item-title">1. 一日解放（Day Release）：中層甲板拿露西亞太陽眼鏡</span>
+              <span class="item-title">一日解放（Day Release）：中層甲板露西亞太陽眼鏡＋3 處感情度</span>
               <span class="pill pink">永久會錯過</span>
             </div>
-            <div class="item-desc">遊艇「尋找馬蒂亞」階段，<strong>先別下底層</strong>；到中層甲板樓梯欄杆旁跟情侶對話拿 <strong>露西亞的太陽眼鏡（Lucia's Sunglasses）</strong>。</div>
+            <div class="item-desc">① 遊艇「尋找馬蒂亞」階段<strong>先別下最底層</strong>，到中層甲板往底層樓梯欄杆旁跟情侶對話拿 <strong>露西亞的太陽眼鏡（Lucia's Sunglasses）</strong>；② 把握 3 處感情度：小海鯊選<strong>「與傑森共乘」</strong>、進 Nine1Nine 夜店選<strong>「牽手」</strong>、飯店套房陽台跳泳池前再選<strong>「牽手」</strong>。</div>
           </div>
         </label>
+      </div>
 
+      <!-- PHASE 3 -->
+      <div class="phase-head">
+        <span class="phase-tag p3">階段三</span>
+        <span class="phase-title">《一日解放》後 → 進《遊客陷阱》前（限時支線＆唯一會錯過金槍）</span>
+      </div>
+      <div class="check-list">
         <label class="check-item" data-id="c2">
           <input type="checkbox" />
           <div class="item-body">
             <div class="item-top">
-              <span class="item-title">2. 下班了（Clock Out）：16:00 前接露西亞</span>
+              <span class="item-title">下班了（Clock Out）：16:00 前開車接露西亞</span>
               <span class="pill">限時來電</span>
             </div>
-            <div class="item-desc">打完《一日解放》後白天自由漫遊時留意露西亞來電（不可拒接；部分攻略指需感情等級 3/4）。開車或騎車在遊戲時間 <strong>16:00 前</strong>到蘭托礁島社區中心接她。</div>
+            <div class="item-desc">打完《一日解放》後白天自由漫遊時留意露西亞來電（不可拒接；部分攻略指需感情等級達 3/4 <em>Crazy in Love</em>）。<strong>務必開車或騎車</strong>（走路她會吐槽拒走）於遊戲時間 <strong>16:00 前</strong>到蘭托礁島社區中心接她回家，可提升感情。</div>
           </div>
         </label>
 
@@ -378,21 +565,21 @@
           <input type="checkbox" />
           <div class="item-body">
             <div class="item-top">
-              <span class="item-title">3. 敲鐘！（Ring the Bell!）：去鏽蝕船錨找卡爾喝酒</span>
+              <span class="item-title">敲鐘！（Ring the Bell!）：陪卡爾喝酒→送回家→隔天回店領限定服飾</span>
               <span class="pill danger">進《身陷沼澤》前截止</span>
             </div>
-            <div class="item-desc">在去碼頭找布萊恩開主線 <strong>《身陷沼澤（Swamped）》前</strong>，收到卡爾簡訊務必先完成本支線並送他回家，解鎖永久限定 <strong>白色鏽蝕船錨 T 恤與帽子</strong>。</div>
+            <div class="item-desc">準備去碼頭找布萊恩開主線 <strong>《身陷沼澤（Swamped）》前</strong>，收到卡爾簡訊務必先繞去<strong>鏽蝕船錨酒吧</strong>：① 務必選<strong>「送他回家（Give Ride Home）」</strong>（拒絕或離開即無獎勵）；② <strong>關鍵領獎步驟</strong>：送完後<strong>睡覺／過天等卡爾傳第二封簡訊</strong>，再回鏽蝕船錨後方周邊商品區（與擋路的 Jimmy 對話）才能實際解鎖購買永久限定 <strong>白色鏽蝕船錨 T 恤與帽子（共 2 件）</strong>。</div>
           </div>
         </label>
 
-        <label class="check-item" data-id="c4">
+        <label class="check-item" data-id="e6">
           <input type="checkbox" />
           <div class="item-body">
             <div class="item-top">
-              <span class="item-title">4. 找到遺失的毒品（Find the Lost Drugs）</span>
-              <span class="pill">限時支線</span>
+              <span class="item-title">身陷沼澤（Swamped）：任務結束回家選「對露西亞坦承」</span>
+              <span class="pill pink">感情度選項</span>
             </div>
-            <div class="item-desc">卡爾簡訊觸發，到蘭托礁島北側 4 處沼澤回收空投包裹並變現。<strong>在《身陷沼澤》前賣給唐尼（Donnie）價格較高</strong>；進《遊客陷阱》後任務消失。</div>
+            <div class="item-desc">完成《一日解放》《萬里無雲》《建立生活》後於碼頭開啟。任務結束回到傑森家時出現對話選擇，建議<strong>選擇向露西亞坦承／告知最新狀況</strong>以提升兩人感情等級（選擇隱瞞會錯過加成）。</div>
           </div>
         </label>
 
@@ -400,11 +587,22 @@
           <input type="checkbox" />
           <div class="item-body">
             <div class="item-top">
-              <span class="item-title">5. 阿唐的消失（Don Gone）：浴室墨鏡＋後車廂黃金左輪</span>
+              <span class="item-title">阿唐的消失（Don Gone）：浴室墨鏡＋後車廂黃金左輪</span>
               <span class="pill gold">唯一會錯過獨特武器</span>
             </div>
-            <div class="item-desc">緊接《身陷沼澤》後的主線：① 搜唐尼拖車時拿<strong>浴室架上「唐尼的飛行員太陽眼鏡」</strong>。② 後段處理唐尼的車時，<strong>務必在摧毀車前打開後車廂</strong>拿限定金槍 <strong>唐尼的霍克與立德 .38（Donnie's H&amp;L .38 Revolver）</strong>！</div>
+            <div class="item-desc">緊接《身陷沼澤》後自動開啟：① 搜唐尼拖車（按 <span class="kbd">L3</span>+<span class="kbd">R3</span> 鷹眼高亮互動點）拿<strong>浴室架上「唐尼的飛行員太陽眼鏡」</strong>（記得回衣櫃確認領取）；② 後段處理唐尼的車時，<strong>務必在摧毀車前打開後車廂</strong>拿限定金槍 <strong>唐尼的霍克與立德 .38（Donnie's H&amp;L .38 Revolver）</strong>！</div>
             <div class="item-sub">提醒：玩家回報拿槍後馬上讀檢查點可能沒正確入庫，建議拿完順打過關並存檔。</div>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="e7">
+          <input type="checkbox" />
+          <div class="item-body">
+            <div class="item-top">
+              <span class="item-title">唐尼遺失的沉船貨物（Donnie's Lost Drugs）：外海潛水賺 $1,200</span>
+              <span class="pill gold">可選支線</span>
+            </div>
+            <div class="item-desc">《身陷沼澤》後出現於蘭托礁島東北 Corsair Key 外海粉色搜索區。建議<strong>搶一艘船開過去</strong>（游泳太遠），潛至搜索區<strong>東南方海底沉船尾部隔間</strong>取出袋子，送回布萊恩倉庫即可現賺 <strong>$1,200</strong>（進《遊客陷阱》前拿完）。</div>
           </div>
         </label>
 
@@ -412,10 +610,10 @@
           <input type="checkbox" />
           <div class="item-body">
             <div class="item-top">
-              <span class="item-title">6. 雪莉（Shirley）二連支線：蘭姆酒 → 偷代步車</span>
+              <span class="item-title">雪莉（Shirley）二連支線：蘭姆酒 → 偷代步車</span>
               <span class="pill danger">進《遊客陷阱》前截止</span>
             </div>
-            <div class="item-desc">找鄰居雪莉先解 <strong>《拿取雪莉的蘭姆酒（Get Shirley's Rum）》</strong>，睡覺過 1–2 天再找她解 <strong>《偷走代步車（Steal the Scooter）》</strong>（第一章可借開她的白色 Maibatsu Penumbra 跑車）。</div>
+            <div class="item-desc">若尚未完成，找鄰居雪莉先解 <strong>《拿取雪莉的蘭姆酒（Get Shirley's Rum）》</strong>（問 Three Sheets Liquor 店員時可順便詢問後方鳥叫，標記隱藏保險箱據點），睡覺過 1–2 天再找她解 <strong>《偷走代步車（Steal the Scooter）》</strong>（第一章可借開白色 Maibatsu Penumbra 跑車）。</div>
           </div>
         </label>
 
@@ -423,21 +621,28 @@
           <input type="checkbox" />
           <div class="item-body">
             <div class="item-top">
-              <span class="item-title">7. 閱讀傑森家周圍 5 本書／雜誌＋清空信箱匯款</span>
+              <span class="item-title">閱讀傑森家周圍 5 本書／雜誌＋清空信箱匯款</span>
               <span class="pill">住處限定</span>
             </div>
-            <div class="item-desc">搬離後無法回原屋讀：《榮耀的灰燼》（床邊）、《設計致命 / Lethal By Design》（客廳桌）、《虎鯨》（東側客廳窗邊）、《魚叉》（屋下工具室）、《身體副本 / Body Copy》（後甲板健身器材旁）。</div>
+            <div class="item-desc">搬離後無法回原屋讀：《榮耀的灰燼》（床邊）、《設計致命 / Lethal By Design》（客廳桌）、《虎鯨》（東側客廳窗邊）、《魚叉》（屋下工具室）、《身體副本 / Body Copy》（後甲板健身器材旁）；另記得清空信箱中布萊恩的匯款。</div>
           </div>
         </label>
+      </div>
 
+      <!-- PHASE 4 -->
+      <div class="phase-head">
+        <span class="phase-tag p4">階段四</span>
+        <span class="phase-title">《重新整頓》後：《遊客陷阱》前資產避坑、存檔與章末連戰</span>
+      </div>
+      <div class="check-list">
         <label class="check-item" data-id="c8">
           <input type="checkbox" />
           <div class="item-body">
             <div class="item-top">
-              <span class="item-title">8. 家庭儲蓄存滿 $5,000（ATM → BuckMe）</span>
+              <span class="item-title">家庭儲蓄存滿 $5,000（ATM → BuckMe）</span>
               <span class="pill safe">資產保值</span>
             </div>
-            <div class="item-desc">進《遊客陷阱》前，把現金透過 ATM 存入 BuckMe 並轉進 <strong>家庭儲蓄（Family Savings）</strong> 滿額 $5,000，這是唯一直接帶到第二章的銀行資金。</div>
+            <div class="item-desc">完成《重新整頓／重新校準（Recalibration）》後、進《遊客陷阱》前，把現金透過 ATM 存入 BuckMe 並轉進 <strong>家庭儲蓄（Family Savings）</strong> 滿額 $5,000，這是唯一直接帶到第二章的銀行資金。</div>
           </div>
         </label>
 
@@ -445,7 +650,7 @@
           <input type="checkbox" />
           <div class="item-body">
             <div class="item-top">
-              <span class="item-title">9. 超過 $5,000 的餘錢全買武器／配件／刺青</span>
+              <span class="item-title">超過 $5,000 的餘錢全買武器／配件／刺青</span>
               <span class="pill safe">跨章保留</span>
             </div>
             <div class="item-desc">多餘現金不要留身上，也<strong>不要花錢改傑森的車（Vapid Ganado）或大量買普通衣服</strong>（實測普通商店衣服不會繼承到第二章）；全砸在武器、配件與刺青最划算。</div>
@@ -456,10 +661,10 @@
           <input type="checkbox" />
           <div class="item-body">
             <div class="item-top">
-              <span class="item-title">10. 進《遊客陷阱》前留一個獨立手動存檔</span>
+              <span class="item-title">進《遊客陷阱》前留一個獨立手動存檔</span>
               <span class="pill danger">保險必做</span>
             </div>
-            <div class="item-desc">確認完成《重新整頓（Recalibration）》後，先開新欄位手動存檔，再去找沙灘上的露西亞開啟《遊客陷阱》。</div>
+            <div class="item-desc">確認完成《重新整頓／重新校準（Recalibration）》後，先開新欄位手動存檔，再去找沙灘上的露西亞開啟《遊客陷阱（Tourist Trap）》。</div>
           </div>
         </label>
 
@@ -467,7 +672,7 @@
           <input type="checkbox" />
           <div class="item-body">
             <div class="item-top">
-              <span class="item-title">11. 溫暖的家（Home Sweet Home）：致電安迪拿夾克</span>
+              <span class="item-title">溫暖的家（Home Sweet Home）：致電安迪拿夾克</span>
               <span class="pill pink">章末連戰限定</span>
             </div>
             <div class="item-desc">章末連戰第 2 關逃離選擇時，選<strong>「致電安迪（Andy）來接應」</strong>並潛行不被發現上車 → 解鎖 <strong>露西亞的安迪夾克（Andy's Jacket）</strong>。</div>
@@ -478,7 +683,7 @@
           <input type="checkbox" />
           <div class="item-body">
             <div class="item-top">
-              <span class="item-title">12. 溫暖的家（Home Sweet Home）：帶走湯瑪斯的照片</span>
+              <span class="item-title">溫暖的家（Home Sweet Home）：帶走湯瑪斯的照片</span>
               <span class="pill pink">章末連戰限定</span>
             </div>
             <div class="item-desc">離開屋子前，記得拿取前門旁小架子上的 <strong>湯瑪斯的照片（Tomás' Photo）</strong>。</div>
@@ -494,7 +699,7 @@
         <li><strong>卡爾（Cal）釣魚委託</strong>、<strong>翠鳥幫（Kingfishers）幫派據點</strong>。</li>
         <li><strong>所有獎盃相關「陌生人與怪咖（Strangers &amp; Freaks）」</strong>（含柯克 Kirk 的臭鼬猿 <em>Skunk Apeology 101</em>）。</li>
       </ul>
-      <p style="font-size:12.5px; color:var(--muted);">註：若已超過更早期的《暢通管道》《歸家》《實地行動》而錯過雪茄／修屋項鍊／陽台冥想，雖無法回頭補拿，但完全不影響獎盃與 100% 完成度，可放心往前推。</p>
+      <p style="font-size:12.5px; color:var(--muted);">註：若已超過更早期的《暢通管道（Pipework）》與《歸家（Coming Home）》而錯過馬西索雪茄或 $475 湯瑪斯項鍊，雖無法回頭補拿，但完全不影響白金獎盃與 100% 完成度，可放心從《實地行動》繼續往前推。</p>
     </div>
   </section>
 
@@ -544,19 +749,19 @@
     <div class="card">
       <h2>100% 完成度省時習慣（PowerPyx 建議）</h2>
       <ul>
-        <li><strong>看到新載具就掃一下</strong>：用手機 <strong>WAiNK App</strong> 掃描（100% 需掃 200/277 種基礎車型，含船與飛機）。</li>
+        <li><strong>看到新載具就掃一下</strong>：用手機 <strong>WAiNK App</strong> 掃描（100% 需掃 200/277 種基礎車型，含船與飛機；《萬里無雲》飛車黨機庫有整排機車可順手掃！）。</li>
         <li><strong>看到新動物就用望遠鏡看</strong>：武器輪切出<strong>望遠鏡</strong>瞄準研究（100% 需 100/255 種，不用狩獵剝皮）。</li>
       </ul>
     </div>
   </section>
 
   <footer class="sources">
-    <strong>查證來源（資料日期：2026-12-03｜對應發售版 2026-11-19）</strong>
+    <strong>查證來源（更新日期：2026-12-03｜對應發售版 2026-11-19）</strong>
     <ul>
-      <li>PowerPyx：<a href="https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/" target="_blank" rel="noopener">Trophy Guide &amp; Roadmap</a> ／ <a href="https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/" target="_blank" rel="noopener">Day Release</a> ／ <a href="https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/" target="_blank" rel="noopener">Don Gone</a> ／ <a href="https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/" target="_blank" rel="noopener">Tourist Trap</a> ／ <a href="https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/" target="_blank" rel="noopener">Personal Car</a></li>
+      <li>PowerPyx：<a href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/" target="_blank" rel="noopener">Full Walkthrough</a> ／ <a href="https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/" target="_blank" rel="noopener">Down to Earth</a> ／ <a href="https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough/" target="_blank" rel="noopener">BuckMe</a> ／ <a href="https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough/" target="_blank" rel="noopener">Find the Lost Drugs</a> ／ <a href="https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough/" target="_blank" rel="noopener">Clear Skies</a> ／ <a href="https://www.powerpyx.com/gta-6-building-a-life-walkthrough/" target="_blank" rel="noopener">Building a Life</a> ／ <a href="https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/" target="_blank" rel="noopener">Day Release</a> ／ <a href="https://www.powerpyx.com/gta-6-clock-out-walkthrough/" target="_blank" rel="noopener">Clock Out</a> ／ <a href="https://www.powerpyx.com/gta-6-swamped-walkthrough/" target="_blank" rel="noopener">Swamped</a> ／ <a href="https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/" target="_blank" rel="noopener">Don Gone</a> ／ <a href="https://www.powerpyx.com/gta-6-donnies-lost-drugs-walkthrough/" target="_blank" rel="noopener">Donnie's Lost Drugs</a> ／ <a href="https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/" target="_blank" rel="noopener">Recalibration</a> ／ <a href="https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/" target="_blank" rel="noopener">Tourist Trap</a> ／ <a href="https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/" target="_blank" rel="noopener">Trophy Guide</a> ／ <a href="https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/" target="_blank" rel="noopener">Personal Car</a></li>
       <li>Rock Paper Shotgun：<a href="https://www.rockpapershotgun.com/gta-6-nova-auto-junkyard-key-valuables" target="_blank" rel="noopener">Nova Auto Junkyard Key Valuables（M7 據點）</a></li>
       <li>巴哈姆特 GTA 哈啦板：<a href="https://forum.gamer.com.tw/Co.php?bsn=4737&amp;sn=436295" target="_blank" rel="noopener">GTA6 第一章結束前建議事項（2026-11-20）</a></li>
-      <li>交叉核對：IGN（All Chapter 1 Missables，2026-11-27）、KeenGamer（出眾載具重生與跨章服飾實測，2026-12-03）</li>
+      <li>交叉核對：IGN（All Chapter 1 Missables、Down to Earth 烘衣機 $800、All Meditation Spots、Ring the Bell!）、GTABase（Ring the Bell! 領獎流程）、KeenGamer（出眾載具重生與跨章服飾實測）</li>
     </ul>
     <div class="footer-actions">
       <span>暗色護眼設計｜本機自動記住勾選</span>
